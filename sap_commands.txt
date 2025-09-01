@@ -1,12 +1,15 @@
-sapcontrol -nr 30 -function GetProcessList
-sapcontrol -nr 31 -function Start
-sapcontrol -nr 31 -function Stop
-
-sapcontrol -nr 30 -function StopSystem
-sapcontrol -nr 30 -function GetProcessList
-sapcontrol -nr 30 -function GetSystemInstanceList
-sapcontrol -nr 31 -function StopSystem
 sapcontrol -nr 31 -function GetProcessList
+sapcontrol -nr 31 -function Stop
+sapcontrol -nr 31 -function Start
+sapcontrol -nr 31 -function GetProcessList
+
+
+sapcontrol -nr 31 -function GetSystemInstanceList
+sapcontrol -nr 31 -function StopSystem
+sapcontrol -nr 31 -function StartSystem
+sapcontrol -nr 31 -function GetSystemInstanceList
+
+
 
 
 
